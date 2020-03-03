@@ -1,1 +1,1 @@
-Welcome to the oioioi wiki!
+Welcome to the oioioi wiki.
