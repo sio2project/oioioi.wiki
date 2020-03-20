@@ -27,10 +27,11 @@ Spróbujmy przygotować teraz najprostszą paczkę.
 
 ### Pomysł
 
-Zadanie które będziemy przygotowywać będzie wymagało od uczestnika
-podniesienia liczby do kwadratu.
-Zadanie nazwiemy kwadrat, więc jego naturalnym skrótem będzie kwa.
-Paczkę którą omawiamy poniżej można znaleźć [tutaj](https://github.com/sio2project/task-package-examples/tree/master/tutorial/kwa).
+Przygotujemy paczkę dla zadania, które nazwiemy **Kwadrat** i opatrzymy skrótem **kwa**.
+Jako rozwiązania wymagać będziemy programu podnoszącego otrzymaną na wejściu liczbę do kwadratu
+i wypisującego wynik na standardowe wyjście.
+Paczkę, którą omawiamy poniżej, można znaleźć
+[tutaj](https://github.com/sio2project/task-package-examples/tree/master/tutorial/kwa).
 
 
 ### Katalogi
@@ -59,8 +60,8 @@ a ich rozszerzenie to .in.
 Dla plików wyjściowych rozszerzenie to .out.
 
 Przygotujmy teraz kilka testów do naszego zadania.
-W przypadku tak prostego zadania możemy wygenerować pliki wyjściowe używając kalkulatora.
-Jeśli zadanie będzie trudniejsze, wygodniej będzie to robić korzystając
+W przypadku tak prostego zadania możemy wygenerować pliki wyjściowe, używając kalkulatora.
+Jeśli zadanie będzie trudniejsze, wygodniej będzie to zrobić, korzystając
 z (napisanego wcześniej) rozwiązania wzorcowego.
 
 Stwórzmy nasz pierwszy test, będzie to
@@ -77,11 +78,11 @@ Odpowiedzią oczywiście będzie liczba 0, więc dodajmy ją do pliku
 Powyższy test (i kilka dodatkowych) dodano w plikach do folderów
 [kwa/in](https://github.com/sio2project/task-package-examples/tree/master/tutorial/kwa/in) oraz
 [kwa/out](https://github.com/sio2project/task-package-examples/tree/master/tutorial/kwa/out).
-W szczególności pojawił się test 
+W szczególności pojawił się test
 [kwa2.in](https://github.com/sio2project/task-package-examples/blob/master/tutorial/kwa/in/kwa2.in)
 zawierający liczbę ujemną
 i test [kwa5.in](https://github.com/sio2project/task-package-examples/blob/master/tutorial/kwa/in/kwa5.in)
-zawierający liczbę która po podniesieniu do kwadratu przekroczy typ int w C++.
+zawierający liczbę, która po podniesieniu do kwadratu przekroczy typ int w C++.
 O tym jak układać dobre testy (poprawne i pełne) będziemy mówić w następnych częściach tego poradnika.
 
 ### Wrzucenie paczki na SIO2
@@ -91,14 +92,14 @@ W tym celu skompresujemy stworzony przez nas folder do jednego z dozwolonych for
 Wybierzmy sobie rozszerzenie .zip.
 Niezależnie od systemu operacyjnego wykorzystamy do tego program 7-Zip.
 Na Windowsie musimy kliknąć prawym przyciskiem myszy na folder, wybrać 7-Zip
-i "Dodaj do kwa.zip".
+i **Dodaj do kwa.zip**.
 Na Linuxie możemy zrobić to za pomocą poniższej komendy w terminalu.
 ```bash
 7z a -tzip kwa.zip kwa
 ```
-Teraz musimy wejść w kontest do którego chcemy dodać zadanie.
-Po lewej stronie powinniśmy zobaczyć przycisk Administracja Konkursu.
-Po kliknięciu na niego wyświetli się lista z której wybieramy Zadania, a potem dodaj zadanie.
+Teraz musimy wejść w kontest, do którego chcemy dodać zadanie.
+Po lewej stronie powinniśmy zobaczyć przycisk **Administracja Konkursu**.
+Po kliknięciu na niego wyświetli się lista, z której wybieramy **Zadania**, a potem **Dodaj zadanie**.
 Wybieramy rundę i dodajemy skompresowany plik.
-Po kliknięciu wyślij zostaniemy przeniesieni do strony "Paczki do zadań", gdzie po chwili nasza paczka
-powinna zaświecić się na zielono.
+Po kliknięciu **Wyślij** zostaniemy przeniesieni do strony **Paczki do zadań**,
+gdzie po chwili oczekiwania (i odświeżeniu strony) nasza paczka zaświeci się na zielono.
