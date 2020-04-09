@@ -170,7 +170,7 @@ time_limits:
 ### Punktacja
 
 Chcąc ustalić punktację poszczególnych grup należy użyć klucza **scores**.
-W tym słowniku wartościami powinny być numery kolejnych grup, a wartościami liczby całkowite
+W tym słowniku kluczami powinny być numery kolejnych grup, a wartościami liczby całkowite
 oznaczające punkty przyznane za te grupy.
 Dopuszczalne jest, aby punkty nie sumowały się do 100.
 Nie należy określać punktacji dla grupy zero.
