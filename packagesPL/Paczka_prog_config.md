@@ -1,5 +1,6 @@
 # Paczka ze wzorcówką
 
+
 ## Problem
 
 Często zdarza się, że ciężko wygenerować pliki wyjściowe bez użycia rozwiązania wzorcowego.
@@ -26,7 +27,7 @@ Gotową paczkę, omawianą poniżej, można znaleźć
 ### Białe znaki
 
 System w ciekawy sposób traktuje białe znaki.
-Domyślnie, spacje i entery zostaną pominięte w obrębie jednej linii.
+Domyślnie, spacje i tabulatory zostaną pominięte w obrębie jednej linii.
 W takim razie dwa pliki:
 ```
 1           1
@@ -162,8 +163,8 @@ to musimy napisać:
 time_limit: 1000
 
 time_limits: 
-	2: 5000
-	2a: 1000
+    2: 5000
+    2a: 1000
 ```
 
 

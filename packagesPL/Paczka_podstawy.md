@@ -24,9 +24,6 @@ Spróbujmy przygotować teraz najprostszą paczkę.
 
 ## Zadanie
 
-
-### Pomysł
-
 Przygotujemy paczkę dla zadania, które nazwiemy **Kwadrat** i opatrzymy skrótem **kwa**.
 Jako rozwiązania wymagać będziemy programu podnoszącego otrzymaną na wejściu liczbę do kwadratu
 i wypisującego wynik na standardowe wyjście.
