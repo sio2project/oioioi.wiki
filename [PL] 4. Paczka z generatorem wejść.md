@@ -1,6 +1,3 @@
-# Tworzenie paczek z generatorem wejść
-
-
 ## Problem
 
 We wszystkich poprzednich poradnikach, struktura wejścia była bardzo prosta.

@@ -1,5 +1,3 @@
-# Submitting a package with a model solution
-
 ## Problem
 
 Generating output files without a model solution often turns out to be a rather difficult task.

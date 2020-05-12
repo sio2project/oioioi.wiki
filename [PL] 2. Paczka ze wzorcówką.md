@@ -1,6 +1,3 @@
-# Paczka ze wzorcówką
-
-
 ## Problem
 
 Często zdarza się, że ciężko wygenerować pliki wyjściowe bez użycia rozwiązania wzorcowego.

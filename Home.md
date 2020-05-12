@@ -6,12 +6,12 @@ Welcome to the **OIOIOI** wiki.
 ## Index of creating packages tutorial
 
 Polska wersja:
-- [Podstawowa paczka](packagesPL/Paczka_podstawy.md)
-- [Rozwiązania wzorcowe, błędne, wolne i plik konfiguracyjny](packagesPL/Paczka_prog_config.md)
-- [Makefile i weryfikator wyjść](packagesPL/Paczka_checkerka_makefile.md)
-- [Generator i weryfikator wejść](packagesPL/Paczka_ingen_inwer.md)
-- [Paczka z biblioteczką](packagesPL/Paczka_biblioteczka.md)
+- [Podstawowa paczka]([PL] 1. Podstawowa paczka.md)
+- [Rozwiązania wzorcowe, błędne, wolne i plik konfiguracyjny]([PL] 2. Paczka ze wzorcówką.md)
+- [Makefile i weryfikator wyjść]([PL] 3. Paczka z weryfikacją wyjścia.md)
+- [Generator i weryfikator wejść]([PL] 4. Paczka z generatorem wejść.md)
+- [Paczka z biblioteczką]([PL] 5. Paczka z biblioteczką.md)
 
 English version:
-- [Creating basic package](packagesEN/Paczka_podstawy.md)
-- [Model, slow, bad solutions and config file](packagesEN/Paczka_prog_config.md)
+- [Creating basic package]([EN] 1. Basic package.md)
+- [Model, slow, bad solutions and config file]([EN] 2. Package with a model solution.md)

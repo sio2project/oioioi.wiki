@@ -1,6 +1,3 @@
-# Package
-
-
 ## Judging a solution
 
 Upon submission to SIO2, a program is executed on several tests prepared by the problem's author.

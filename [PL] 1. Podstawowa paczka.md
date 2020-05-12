@@ -1,6 +1,3 @@
-# Paczka
-
-
 ## W jaki sposób zadanie jest sprawdzane?
 
 Program wysłany do oceny na SIO2 jest uruchamiany na przygotowanych przez autora zadania testach.

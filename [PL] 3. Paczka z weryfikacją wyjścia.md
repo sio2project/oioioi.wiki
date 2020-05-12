@@ -1,6 +1,3 @@
-# Paczka z weryfikacją wyjścia (wyjściem niedeterministycznym)
-
-
 ## Problem
 
 Istnieje grupa zagadnień, które posiadają wiele poprawnych rozwiązań.

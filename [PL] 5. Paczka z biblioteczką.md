@@ -1,5 +1,3 @@
-# Tworzenie paczek z biblioteczką
-
 ## Wstęp - kiedy potrzebujemy biblioteczki
 
 Często zdarzają się sytuacje, gdy w zadaniu program nie powinien posiadać pełnych informacji.
