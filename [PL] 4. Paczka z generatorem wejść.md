@@ -25,7 +25,7 @@ Testy powinny być tak dobrane, by różnicowały poszczególne klasy (poprawnyc
 Dobierając testy, należy kierować się następującymi ogólnymi wytycznymi:
 * Przy każdym uruchomieniu generatorki, utworzone testy muszą być identyczne.
 * To, ile punktów zdobywa dane rozwiązanie, powinno odzwierciedlać
-wysiłek (koncepcyjny i~programistyczny) konieczny do jego opracowania.
+wysiłek (koncepcyjny i programistyczny) konieczny do jego opracowania.
 W przypadku wątpliwości należy równomiernie rozdzielić punkty
 między coraz efektywniejsze rozwiązania.
 * To, ile testów przejdzie dane rozwiązanie, powinno

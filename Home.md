@@ -6,12 +6,12 @@ Welcome to the **OIOIOI** wiki.
 ## Index of creating packages tutorial
 
 Polska wersja:
-- [Podstawowa paczka]([PL] 1. Podstawowa paczka.md)
-- [Rozwiązania wzorcowe, błędne, wolne i plik konfiguracyjny]([PL] 2. Paczka ze wzorcówką.md)
-- [Makefile i weryfikator wyjść]([PL] 3. Paczka z weryfikacją wyjścia.md)
-- [Generator i weryfikator wejść]([PL] 4. Paczka z generatorem wejść.md)
-- [Paczka z biblioteczką]([PL] 5. Paczka z biblioteczką.md)
+- [Podstawowa paczka](https://github.com/sio2project/oioioi/wiki/%5BPL%5D-1.-Podstawowa-paczka)
+- [Rozwiązania wzorcowe, błędne, wolne i plik konfiguracyjny](https://github.com/sio2project/oioioi/wiki/%5BPL%5D-2.-Paczka-ze-wzorc%C3%B3wk%C4%85)
+- [Makefile i weryfikator wyjść](https://github.com/sio2project/oioioi/wiki/%5BPL%5D-3.-Paczka-z-weryfikacj%C4%85-wyj%C5%9Bcia)
+- [Generator i weryfikator wejść](https://github.com/sio2project/oioioi/wiki/%5BPL%5D-4.-Paczka-z-generatorem-wej%C5%9B%C4%87)
+- [Paczka z biblioteczką](https://github.com/sio2project/oioioi/wiki/%5BPL%5D-5.-Paczka-z-biblioteczk%C4%85)
 
 English version:
-- [Creating basic package]([EN] 1. Basic package.md)
-- [Model, slow, bad solutions and config file]([EN] 2. Package with a model solution.md)
+- [Creating basic package](https://github.com/sio2project/oioioi/wiki/%5BEN%5D-1.-Basic-package)
+- [Model, slow, bad solutions and config file](https://github.com/sio2project/oioioi/wiki/%5BEN%5D-2.-Package-with-a-model-solution)
