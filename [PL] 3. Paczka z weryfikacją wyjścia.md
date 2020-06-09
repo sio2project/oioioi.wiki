@@ -47,13 +47,14 @@ W celu ułatwienia pracy (nie zapominając o bezpieczeństwie) powstała bibliot
 Posiada ona wiele funkcji do wczytywania wejścia.
 Można oczywiście zastosować dowolnie inną metodę, trzeba jednak pamiętać o tym, że uczestnicy mogą próbować
 różnych metod oszukania naszego programu sprawdzającego!
-W dalszej części poradnika będziemy korzystać z biblioteki *oi.h*, a program weryfikujący [puzchk.cpp] napiszemy w C++.
+W dalszej części poradnika będziemy korzystać z biblioteki *oi.h*, a program weryfikujący
+[puzchk.cpp](https://github.com/sio2project/task-package-examples/blob/master/tutorial/puz/prog/puzchk.cpp) napiszemy w C++.
 Najpierw jednak, musimy omówić inne narzędzia, ułatwiające pracę nad paczką.
 
 
 ### Makefile
 
-Wygodnym narzędziem do lokalnej pracy nad paczką jest program make.
+Wygodnym narzędziem do lokalnej pracy nad paczką jest program *make*.
 Działa on pod Linuxem, którego polecamy do pracy nad paczkami trudniejszymi niż te w pierwszych dwóch poradnikach.
 Make to program powłoki systemowej, który ma na celu automatyzację procesu kompilacji programów,
 na które składa się wiele zależnych od siebie plików.
@@ -69,17 +70,18 @@ który służy do kompilacji rozwiązań.
 Dokładna specyfikacja nie jest wymagana do korzystania z ułatwień dostarczonych przez program make,
 więc nie będziemy jej dokładnie omawiać.
 Poniższa lista zawiera spis najważniejszych komend:
-* make ingen – wygeneruje pliki wejściowe (wymaga *puzingen*)
-* make inwer – sprawdzi poprawność plików wejściowych (wymaga *puzinwer*)
-* make outgen – uruchomi rozwiązanie wzorcowe (*puz*) na wszystkich testach z folderu *in* i zapisze wyniki w folderze *out*
-* make run – uruchomi rozwiązanie wzorcowe i wyświetli rezultat na ekranie
-* make run_3 – uruchomi trzecie rozwiązanie wzorcowe (plik *puz3*) i wyświetli rezultat na ekranie
-* make run_b1 – uruchomi pierwsze rozwiązanie błędne (plik *puzb1*)
-* make run_s1 – uruchomi pierwsze rozwiązanie wolne (plik *puzs1*)
-* make oirun – uruchomi rozwiązanie wzorcowe, ale skorzysta z sio2jail do oszacowania czasu wykonania
+* `make ingen` – wygeneruje pliki wejściowe (wymaga *puzingen*)
+* `make inwer` – sprawdzi poprawność plików wejściowych (wymaga *puzinwer*)
+* `make outgen` – uruchomi rozwiązanie wzorcowe (*puz*) na wszystkich testach z folderu *in* i zapisze wyniki w folderze *out*
+* `make run` – uruchomi rozwiązanie wzorcowe i wyświetli rezultat na ekranie
+* `make run_3` – uruchomi trzecie rozwiązanie wzorcowe (plik *puz3*) i wyświetli rezultat na ekranie
+* `make run_b1` – uruchomi pierwsze rozwiązanie błędne (plik *puzb1*)
+* `make run_s1` – uruchomi pierwsze rozwiązanie wolne (plik *puzs1*)
+* `make oirun` – uruchomi rozwiązanie wzorcowe, ale skorzysta z [sio2jail](https://github.com/sio2project/sio2jail)
+do oszacowania czasu wykonania
 (wymaga ustawienia ścieżki do oiejq.sh w makefile.in)
-* make report > report.html – wygeneruje raport html, z uruchomienia wszystkich rozwiązań i zapisze rezultat w pliku report.html
-* make oireport > oireport.html – analogicznie jak wyżej, jednak do uruchomienia zostanie użyty sio2jail
+* `make report > report.html` – wygeneruje raport html, z uruchomienia wszystkich rozwiązań i zapisze rezultat w pliku report.html
+* `make oireport > oireport.html` – analogicznie jak wyżej, jednak do uruchomienia zostanie użyty sio2jail
 
 Uruchamiamy wszystkie powyższe komendy w folderze głównym.
 Temat generatora i weryfikatora wejść zostanie poruszony w następnym poradniku.
@@ -104,6 +106,10 @@ która jest dokładną specyfikacją wejścia, następnie sekcja wyjścia, któr
 Potem powinny nastąpić przykłady i sekcja z ocenianiem, precyzująca pod-zadania.
 Gotowy plik należy nazwać *puzzad.tex*.
 Jeśli chcemy stworzyć pliki w kilku wersjach językowych (np. po angielsku), stworzymy drugi plik *puzzad-en.tex*.
+Musimy wtedy rozpocząć TeXowy dokument od poniższej linijki.
+```TeX
+\documentclass[en]{spiral}
+```
 Aby je skompilować należy użyć polecenia *make* znajdując się w katalogu *puz/doc*.
 Można też użyć polecenia *make clean*, aby usunąć pliki powstałe podczas kompilacji.
 
@@ -263,8 +269,6 @@ Jeśli *k* pokrywa się z liczbą w rozwiązaniu wzorcowym, to wiemy że przyzna
 Wypisujemy wtedy *OK* w pierwszej linii.
 Jeśli chcemy przyznać za test mniej niż 100% punktów, to w trzeciej linii standardowego wyjścia powinna znaleźć się liczba całkowita,
 oznaczająca procent punktów przyznanych za dany test.
-Ten krok nie jest konieczny, bo poprawne pokrycie musi pokryć całe pole, ale możemy i tak sprawdzić, czy na pewno wszystko
-się zgadza.
 Jeśli któreś pole pozostanie odkryte, wypiszemy odpowiedni komunikat i przydzielimy uczestnikowi tylko 50 punktów.
 Gotową checkerkę można znaleźć w pliku
 [puz/prog/puzchk.cpp](https://github.com/sio2project/task-package-examples/blob/master/tutorial/puz/prog/puzchk.cpp).
