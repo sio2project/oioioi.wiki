@@ -46,10 +46,9 @@ wszystkie testy w zestawie.
 Należy starać się, w miarę rozsądku, minimalizować liczbę testów w grupie.
 
 
-
 ### Generator wejścia
 
-W pliku [**leaingen.cpp**](https://github.com/sio2project/task-package-examples/blob/master/tutorial/lea/prog/leaingen.cpp)
+W pliku [leaingen.cpp](https://github.com/sio2project/task-package-examples/blob/master/tutorial/lea/prog/leaingen.cpp)
 będziemy musieli umieścić kod, który wygeneruje testy wejściowe.
 Z reguły każdy autor zadania ma przygotowany swój szablon takiego pliku,
 który specjalnie przygotował sobie pod swoje preferencje pracy nad testami.
@@ -66,7 +65,7 @@ unsigned randomUIntInRange(unsigned a, unsigned b) {
 Teraz zajmiemy się strukturą naszego testu.
 Warto zastanowić się, jakie dane musi posiadać test, aby jednoznacznie móc go wypisać.
 Można wtedy przydzielić temu jedną funkcję, a pozostałymi wypełniać strukturę testu.
-W naszym przypadku będzie to.
+W naszym przypadku będzie to:
 ```C++
 struct Test {
     int n;
@@ -98,7 +97,8 @@ Warto zaznaczyć, że do losowania używamy funkcji dostarczonej przez bibliotek
 ```C++
 RG.randomShuffle(test->edges.begin(), test->edges.end());
 ```
-Teraz możemy stworzyć kilka różnych typów testów. Dokładniejszy ich opis można znaleźć w samym pliku generatorki.
+Teraz możemy stworzyć kilka różnych typów testów.
+Dokładniejszy ich opis można znaleźć w samym pliku generatorki.
 Kod jednej grupy w mainie wygląda następująco.
 ```C++
 { // Test group 1 - n <= 100
@@ -117,7 +117,11 @@ Warto zwrócić uwagę na poniższą linijkę.
 RG.setSeed(1);
 ```
 Ustawienie ziarna dla generatora gwarantuje, że testy będą deterministyczne.
-Teraz po uruchomieniu *make ingen* w folderze **gue** powinny pojawić się wszystkie testy.
+W tym zadaniu ziarno zmieniamy co każdą grupę,
+warto jednak zaznaczyć, że częstą praktyką jest ustalanie
+nowego ziarna dla każdego testu (wtedy zmiana konkretnego testu nie rzutuje na następne należące do tego samego ziarna).
+Więcej o ziarnie i pseudolosowości można przeczytać [tutaj](https://pl.wikipedia.org/wiki/Generator_liczb_pseudolosowych).
+Teraz po uruchomieniu `make ingen` w folderze **gue** powinny pojawić się wszystkie testy.
 
 
 ### Weryfikacja wejścia
@@ -131,12 +135,12 @@ Będzie on działał na bardzo podobnej zasadzie co program do weryfikacji wyjś
 Z pomocą biblioteki *oi.h* będziemy czytać plik wejściowy znak po znaku i sprawdzać czy spełnia on wymagania,
 które gwarantujemy w zadaniu. Należy w szczególności pamiętać o informowaniu o spełnieniu konkretnych podzadań.
 Gotową weryfikatorkę możemy znaleźć w pliku
-[**gueinwer.cpp**](https://github.com/sio2project/task-package-examples/blob/master/tutorial/lea/prog/leainwer.cpp).
-Możemy uruchomić weryfikator wpisując w terminalu *make inwer*.
+[gueinwer.cpp](https://github.com/sio2project/task-package-examples/blob/master/tutorial/lea/prog/leainwer.cpp).
+Możemy uruchomić weryfikator wpisując w terminalu `make inwer`.
 Pisanie weryfikatora wejścia jest bardzo ważnym nawykiem i powinnien znajdować się on w każdej paczce niezależnie od
 poziomu skomplikowania wejścia.
 
 
 ### Czyszczenie
 
-Aby wyczyścić wszystkie wygenerowane testy (prócz testów przykładowych) używamy *make clean-gen*.
+Aby wyczyścić wszystkie wygenerowane testy (prócz testów przykładowych) używamy `make clean-gen`.
