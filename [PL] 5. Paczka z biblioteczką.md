@@ -54,24 +54,24 @@ w szczegóły techniczne z tym związane.
 
 Biblioteczka musi umieć zrobić następujące rzeczy:
 1. Zainicjować się. W skład inicjalizacji wchodzą:
-    * Wczytanie danych z wejścia
+* Wczytanie danych z wejścia
 (tylko w ten sposób może posiadać różne dane dla różnych testów)
-    * Zainicjowanie wszelkich zmiennych, z których będzie korzystać
+* Zainicjowanie wszelkich zmiennych, z których będzie korzystać
 1. Umieć odpowiedzieć na każde z dostępnych zapytań
 (w wypadku naszego zadania dostępne jest tylko jedno,
 ale nic nie stoi na przeszkodzie, by w innych zadaniach było ich więcej).
-    * Umieć zwrócić w szybkim czasie odpowiedź na zapytanie
+* Umieć zwrócić w szybkim czasie odpowiedź na zapytanie
 (jeśli biblioteczka obliczy odpowiedź w 1000 operacji,
 a użytkownik może zadać 1000 zapytań, to może on dostać werdykt
 "Przekroczenie limitu czasu" za samo używanie biblioteczki
 zgodnie z przeznaczeniem, co jest złym zachowaniem!).
-    * Sprawdzić, czy dane zapytanie jest poprawne
+* Sprawdzić, czy dane zapytanie jest poprawne
 (na przykład czy podana liczba nie jest spoza dopuszczalnego zakresu),
 czy nie zostało wywołane za wiele razy, czy została wywołana już funkcja inicjująca,
 ale też czy program nie powinien już się zakończyć
 (na przykład nie została już udzielona odpowiedź),
 oraz wszelkie potencjalne inne wymagania z treści zadania.
-    * Powinno się tak zaimplementować biblioteczkę,
+* Powinno się tak zaimplementować biblioteczkę,
 by jej czas działania był stabilny i taki sam
 dla testów podobnej wielkości. Warto żeby wszystkie zapytania
 (oprócz inicjalizacji/odpowiedzi) działały tak samo szybko,
@@ -80,9 +80,9 @@ Dzięki temu, jako autorzy, możemy lepiej oszacować czas działania programu u
 i lepiej dobrać limity czasowe.
 Także należy zadbać, by biblioteczka zużywała zawsze tyle samo pamięci!
 1. Mieć funkcję do zwrócenia odpowiedzi.
-    * Musi ona wypisać wynik na wyjście oraz poinformować inne funkcje,
+* Musi ona wypisać wynik na wyjście oraz poinformować inne funkcje,
 że nie powinny być już wołane.
-    * Może ona również sprawdzić czy odpowiedź jest poprawna i wypisać taką informację,
+* Może ona również sprawdzić czy odpowiedź jest poprawna i wypisać taką informację,
 zamiast samego wyniku.
 O podejściach do wypisywania wyniku będzie więcej w późniejszej części poradnika.
 
@@ -109,7 +109,7 @@ specyficzne dla tego konkretnego zadania.
 Skoro dla nas to jest nieoczywiste, to co dopiero dla uczestników.
 Dlatego ta sekcja musi wszystko wyjaśniać, żeby byli w stanie uruchomić program u siebie.
 
-Gotowa treść dostępna jest w pliku [guezad.pfd](https://github.com/sio2project/task-package-examples/tree/master/tutorial/gue/doc/guezad.pdf).
+Gotowa treść dostępna jest w pliku [guezad.pdf](https://github.com/sio2project/task-package-examples/tree/master/tutorial/gue/doc/guezad.pdf).
 
 ## Implementacja biblioteki
 
@@ -199,7 +199,7 @@ Kolejne ważne pytanie to jak kompiluje się program z biblioteczką.
 GCC bardzo dobrze radzi sobie z takimi zadaniami, dlatego wystarczy
 podać mu jako argument plik do zlinkowania.
 W ten sposób linijka:
-g++ gue.cpp guelib.cpp -o gue
+```g++ gue.cpp guelib.cpp -o gue```
 wystarczy nam, żeby skompilować nasz program.
 
 Warto jednak skonfigurować pliki w naszej paczce, żeby rozwiązanie było
@@ -216,8 +216,9 @@ Kolejna konfiguracja dotyczy działania paczki po wrzuceniu na portal.
 W tym celu należy zmodyfikować plik config.yml.
 Należy dodać następujące dwie linijki:
 
-extra_compilation_files: ['guelib.h', 'guelib.cpp', 'guelib.i']
+```extra_compilation_files: ['guelib.h', 'guelib.cpp', 'guelib.i']
 extra_compilation_args: {'cpp': 'guelib.cpp'}
+```
 
 Pierwsza z nich mówi, jakie pliki będą nam do kompilacji potrzebne,
 druga, jakie są potrzebne dodatkowe argumenty kompilacji poszczególnych języków.
@@ -262,7 +263,7 @@ if (X != -1)
 Można też do liczb dodać/odjąć stałą, przemnożyć przez dwa, bądź przyłożyć jakąś inną prostą odwracalną funkcję.
 Nie ma sensu przesadnie się wysilać, w końcu jeśli ktoś koniecznie zechce złamać
 nasze szyfrowanie, to duża liczba zgłoszeń powinna zwrócić naszą uwagę.
-O profesjonalnym szyfrowaniu opowiem w następnym tutorialu.
+Nie będę opowiadać o profesjonalnym szyfrowaniu w tym tutorialu.
 
 Przy wypisywaniu wyjścia nie trzeba szyfrować,
 natomiast warto w jakiś sposób zaznaczyć,
@@ -288,7 +289,7 @@ Wynika to ze sposobu działania linkowania programu uczestnika z biblioteką.
 Używany przez nas sposób kompilacja działa w przybliżeniu tak,
 że wkleja kod biblioteczki na początek programu uczestnika.
 Każdy świadom tego uczestnik może łatwo to wykorzystać.
-Dlatego wszystkie funkcje, funkcje pomocnicze i zmienne definiujemy w anonimowym namespacie (czyli namespace bez nazwy).
+Dlatego wszystkie funkcje pomocnicze i zmienne definiujemy w anonimowym namespacie (czyli namespace bez nazwy).
 Jest on widoczny tylko wewnątrz pliku, w którym jest zadeklarowany,
 zatem program uczestnika nie będzie mieć do niego dostępu (mimo linkowania).
 Tylko właściwe funkcje mogą być zadeklarowane poza nim.
