@@ -17,3 +17,4 @@ English version:
 - [Model, slow, bad solutions and config file](https://github.com/sio2project/oioioi/wiki/%5BEN%5D-2.-Package-with-a-model-solution)
 - [Output verification](https://github.com/sio2project/oioioi/wiki/%5BEN%5D-3.-Package-with-an-output-verificator)
 - [Generating input files](https://github.com/sio2project/oioioi/wiki/%5BEN%5D-4.-Package-with-input-generator)
+- [Package with library](https://github.com/sio2project/oioioi/wiki/%5BEN%5D-5.-Package-with-library)
