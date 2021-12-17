@@ -127,69 +127,6 @@ For our problem we've prepared the following additional solutions:
 **treb1.py** – always outputs *Too small to exist*
 **treb2.py** – draws a correct Christmas tree but doesn't consider the n=0 case.
 
-### Configuration file
-
-Time and memory limits can be set from within SIO2 after uploading a package,
-although it's not too convenient (e.g. if you reuse one problem in several
-contests you will have to set the limits each time).
-In order to define time and memory limts, the problem's name and test scores
-we can use a configuration file named **config.yml** located in the package's main directory.
-
-### Problem name
-
-A problem's name can be defined using the **title** key.
-Its value becomes the full name of the problem.
-If it's absent from the config, the problem will be called by its short name.
-In our case the title field will look like this:
-
-```yaml
-title: Tree
-```
-
-### Time/memory limits
-
-Time and memory limits can be set using the **time_limit** and **memory_limit** keys.
-Time limit should be given in milliseconds and memory limit in kilobytes.
-Thus, if we want to set the time limit to 1s and the memory limit to 256MB,
-we will write:
-
-```yaml
-memory_limit: 262144
-time_limit: 1000
-```
-
-However, if we want to be more specific (e.g. set a separate time limit
-for a certain test group or even a certain test), we can include additional
-keys: **time_limits** and **memory_limits**.
-For example, if we'd like the time limit for the second group to be greater
-than for the rest of our tests, except for the test 2a, we will write:
-
-```yaml
-time_limit: 1000
-
-time_limits:
-    2: 5000
-    2a: 1000
-```
-
-### Scoring
-
-In order to define a maximum score for each test group use the **scores** key.
-Then, to each group's number assign an integer defining a maximum possible score
-that can be obtained for passing this group. The scores do not need to add up to 100.
-You shouldn't define a score for the group 0.
-Once you decide to use the **scores** key, you have to define values for every
-test group in the package.
-
-If the configuration file does not contain the **scores** key, scores will be
-assigned to each group automatically. Each test group will be assigned a roughly
-similar number of points. The last test groups (i.e. those with highest numbers)
-may receive a slightly larger maximum score if the default maximum score of 100
-cannot be divided evenly between the groups.
-
-A working configuration file for our problem can be found at
-[tre/config.yml](https://github.com/sio2project/task-package-examples/blob/master/tutorial/tre/config.yml).
-
 ## Submitting the package to SIO2
 
 Upon submitting our package to SIO2 (in the same way as in the previous part)
