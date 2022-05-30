@@ -171,7 +171,7 @@ If we want to give 30 points for a submission passing first group and 70 points 
 we will write:
 
 ```yaml
-points:
+scores:
     1: 30
     2: 70
 ```
