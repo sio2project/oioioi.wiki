@@ -165,7 +165,7 @@ przydzielony w ostatnich grupach.
 reguła wyglądałaby następująco:
 
 ```yaml
-points:
+scores:
     1: 30
     2: 70
 ```
