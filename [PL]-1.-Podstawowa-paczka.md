@@ -1,6 +1,6 @@
 ## W jaki sposób zadanie jest sprawdzane?
 
-Program wysłany do oceny na SIO2 jest uruchamiany na przygotowanych przez autora zadania testach.
+Program wysłany do oceny na SIO2 jest uruchamiany na testach przygotowanych przez autora zadania.
 Każdy test jest opisany przez plik wejściowy, plik wyjściowy, limit czasu oraz limit pamięci.
 Zawartość pliku wejściowego jest przekazywana na standardowe wejście przesłanego do oceny programu.
 Jeżeli program zakończy się poprawnie, a podczas wykonania nie przekroczy limitu czasu
@@ -40,7 +40,7 @@ Najprostsza paczka musi zawierać poniższe katalogi:
 
 ### Treść
 
-Treść zadania najłatwiej dostarczyć w formacie PDF.
+Treść zadania najłatwiej dostarczyć w formacie PDF, nazywając plik według schematu {skrót zadania}zad.pdf i umieszczając go w katalogu doc.
 Możemy wygenerować go w dowolny sposób (TeX, MS Word, Google Docs).
 W przypadku naszego zadania gotową treść umieścimy w pliku
 [kwa/doc/kwazad.pdf](https://github.com/sio2project/task-package-examples/blob/master/tutorial/kwa/doc/kwazad.pdf).
@@ -56,7 +56,7 @@ Dla plików wyjściowych rozszerzenie to .out.
 Przygotujmy teraz kilka testów do naszego zadania.
 W przypadku tak prostego zadania możemy wygenerować pliki wyjściowe, używając kalkulatora.
 Jeśli zadanie będzie trudniejsze, wygodniej będzie to zrobić, korzystając
-z (napisanego wcześniej) rozwiązania wzorcowego.
+z (napisanego wcześniej) rozwiązania wzorcowego. O rozwiązaniach wzorcowych opowiemy w dalszej części tutorialu.
 
 Stwórzmy nasz pierwszy test, będzie to
 [kwa/in/kwa1.in](https://github.com/sio2project/task-package-examples/blob/master/tutorial/kwa/in/kwa1.in).
@@ -76,8 +76,8 @@ W szczególności pojawił się test
 [kwa2.in](https://github.com/sio2project/task-package-examples/blob/master/tutorial/kwa/in/kwa2.in)
 zawierający liczbę ujemną
 i test [kwa5.in](https://github.com/sio2project/task-package-examples/blob/master/tutorial/kwa/in/kwa5.in)
-zawierający liczbę, która po podniesieniu do kwadratu przekroczy typ int w C++.
-O tym jak układać dobre testy (poprawne i pełne) będziemy mówić w następnych częściach tego poradnika.
+zawierający liczbę, która po podniesieniu do kwadratu przekroczy wielkość typu int (32 bity).
+O tym, jak układać dobre testy (poprawne i pełne), będziemy mówić w następnych częściach tego poradnika.
 
 ### Wrzucenie paczki na SIO2
 
@@ -96,4 +96,4 @@ Po lewej stronie powinniśmy zobaczyć przycisk **Administracja Konkursu**.
 Po kliknięciu na niego wyświetli się lista, z której wybieramy **Zadania**, a potem **Dodaj zadanie**.
 Wybieramy rundę i dodajemy skompresowany plik.
 Po kliknięciu **Wyślij** zostaniemy przeniesieni do strony **Paczki do zadań**,
-gdzie po chwili oczekiwania (i odświeżeniu strony) nasza paczka zaświeci się na zielono.
+gdzie po chwili oczekiwania (i odświeżeniu strony) nasza paczka zaświeci się na zielono. Jej status zmieni się na "Uploded".
