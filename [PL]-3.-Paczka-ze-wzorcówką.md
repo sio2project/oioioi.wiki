@@ -11,7 +11,7 @@ testów lub zmieniamy jakieś założenia. Nie musimy wtedy upewniać się, czy 
 
 Tym razem przygotujemy paczkę do zadania **Tree**, którego naturalnym skrótem będzie **tre**.
 Użytkownik na wejściu otrzyma jedną liczbę naturalną, oznaczającą rozmiar choinki.
-Jego program będzie musiał wypisać na wyjście drzewko odpowiedniej wielkości.
+Jego program będzie musiał wypisać na wyjście drzewo odpowiedniej wielkości w ASCII.
 Pełną treść można znaleźć
 [tre1/doc/trezad.pdf](https://github.com/sio2project/task-package-examples/blob/master/tutorial/tre/doc/trezad.pdf).
 Istotnym szczegółem w zadaniu jest fakt, że gdy na wejściu pojawi się liczba 0,
@@ -24,7 +24,7 @@ Gotową paczkę, omawianą poniżej, można znaleźć
 ### Białe znaki
 
 System w ciekawy sposób traktuje białe znaki.
-Domyślnie, spacje i tabulatory zostaną pominięte w obrębie jednej linii.
+Domyślnie wszystkie spacje i tabulatory obok siebie w obrębie jednej linii zostaną potraktowane jako dokładnie jeden znak spacji.
 W takim razie dwa pliki:
 ```
 1           1
@@ -45,8 +45,8 @@ Dlatego, żeby wymusić na użytkowniku dokładne dostosowanie się do formatu w
 zamiast wypisywać znaki na "białym" tle (np. choinka – gwiazdki, tło – spacje),
 wymusimy wypisanie choinki na niepustym tle.
 W naszym przypadku będzie to połączenie znaków # oraz . (choinka – hash, tło – kropka).
-Oczywiście da się osiągnąć ten sam efekt również z białymi znakami, ale nie można zrobić tego porównując pliki wyjściowe.
-Trzeba wtedy użyć programu sprawdzającego wyjście (zwanego też checkerką).
+Oczywiście da się osiągnąć ten sam efekt również z białymi znakami, ale nie można zrobić tego, porównując pliki wyjściowe.
+Trzeba wtedy użyć programu sprawdzającego wyjście (zwanego też checkerką). Używanie checkerki zostanie omówione w następnej części tutoriala.
 
 
 ### Rozwiązanie wzorcowe
@@ -91,7 +91,7 @@ Jeśli testów w grupie będzie powyżej liczby liter w alfabecie łacińskim,
 to zwyczajowo powinniśmy nazywać je **tre3aa**, **tre3ab** itd.
 
 Testy należące do grupy 0 nazywać będziemy testami przykładowymi.
-Są to testy, dla których wyniki będą pokazane uczestnikowi, nawet jeśli pełne wyniki za zadanie są zasłonięte.
+Są to testy, których wynik nie liczy się do sumy punktów uczestnika. Ich wyniki zawsze są widoczne dla uczestnika (nawet jeśli reszta wyników za zadanie jest zasłonięta).
 Często kilka z tych testów podanych jest w treści jako przykłady.
 
 Innym rodzajem testów, które nie są punktowane, są testy **ocen**.
@@ -115,3 +115,10 @@ Oczywiście w obu przypadkach nazwy powinny zaczynać się od skrótu zadania.
 
 W przypadku naszego zadania, przygotowaliśmy rozwiązania **treb1.py**, które zawsze wypisuje *Too small to exist*,
 oraz **treb2.py**, które rozwiązuje poprawnie problem rysowania choinki, ale zapomina o zerowym przypadku.
+
+## Wrzucenie paczki na SIO2
+
+Po wgraniu naszej paczki na SIO2 (w taki sam sposób jak omówiliśmy to w poprzedniej części), możemy podejrzeć wyniki wszystkich programów znajdujących się w folderze **prog** (o tym też wspominaliśmy wcześniej).
+Aby uzyskać dostęp do tego widoku, przechodzimy do zakładki **Administracja Konkursu**, a następnie wybieramy **Zadania**.
+Potem wybieramy zadanie **Tree**, które właśnie dodaliśmy, i klikamy w przycisk **Rozwiązania wzorcowe** widoczny obok jego nazwy. 
+Możemy tam zobaczyć, że rozwiązanie, które zawsze wypisuje *Too small to exist*, otrzymuje 0 punktów, a rozwiązanie, które nie rozpatruje przypadku n=0, traci 40 punktów – dokładnie tak, jak zaplanowaliśmy.
