@@ -19,7 +19,7 @@ POL:
 Witaj w **OIOIOI** wiki.
 **SIO2** to darmowa platforma do prowadzenia konkursów algorytmicznych. **OIOIOI** To jej główny komponent: interfejs sieciowy.
 
-## Samouczek tworzenia paczek:
+## Samouczek tworzenia paczek
 
 - [Podstawowa paczka](https://github.com/sio2project/oioioi/wiki/%5BPL%5D-1.-Podstawowa-paczka)
 - [Plik konfiguracyjny](https://github.com/sio2project/oioioi/wiki/%5BPL%5D-2.-Plik-konfiguracyjny)
