@@ -134,7 +134,7 @@ desired behaviour. Global and group limits can be overriden.
 For example, adding at the end of config:
 
 ```yaml
-override_tests:
+override_limits:
     py:
         time_limit: 2000
         memory_limits:
