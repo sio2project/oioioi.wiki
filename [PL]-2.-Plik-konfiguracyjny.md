@@ -3,7 +3,7 @@
 Autor zadania może nadać specjalne reguły dla wgrywanego zadania, umieszczając je
 je w pliku **config.yml** w korzeniu katalogu paczki.
 
-W tym momencie wspierany przez nas tym paczki -- sinolpack --
+W tym momencie wspierany przez nas typ paczki -- sinolpack --
 pozwala na nadpisanie reguł wymienionych w tabelce poniżej.
 
 |Reguła |Krótki opis|
@@ -40,7 +40,7 @@ title: Tree
 
 ## Title_lang
 
-### Opis reguły
+### Opis
 Tłumaczenie pełnej nazwy problemu jest opisane kluczem **title_<id_języka>**.
 Wartość tego pola staje się pełną nazwą zadania, gdy użytkownik wybiera **<id_języka>** wersję strony.
 Aktualnie wspierane języki (i ich identyfikatory) są zapisane w pliku **settings.py**.
@@ -72,7 +72,7 @@ pamięci otrzymuje status **PRZEKROCZONO LIMIT PAMIĘCI**.
 
 ## Time limit
 
-### Opis reguły
+### Opis
 Limit czasowy jest opisany kluczem **time_limit**.
 Wartość musi być podana w milisekundach.
 
@@ -88,7 +88,7 @@ time_limit: 1000
 
 ## Memory limit
 
-### Opis reguły
+### Opis
 Limit pamięciowy jest opisany kluczem **memory_limit**.
 Wartość musi być podana w kilobajtach.
 
@@ -127,7 +127,7 @@ oraz dla grupy testów.
 Na przykład, dodanie następującej reguły do pliku konfiguracyjnego:
 
 ```yaml
-override_tests:
+override_limits:
     py:
         time_limit: 2000
         memory_limits:
@@ -145,8 +145,8 @@ dla całego zadania.
 
 ## Points
 
-### Opis reguły
-Chcąc ustalić punktację poszczególnych grup należy użyć klucza scores.
+### Opis
+Chcąc ustalić punktację poszczególnych grup należy użyć klucza **scores**.
 W tym słowniku kluczami powinny być numery kolejnych grup, a
 wartościami liczby całkowite oznaczające punkty przyznane za te grupy.
 Dopuszczalne jest, aby punkty nie sumowały się do 100.
@@ -174,9 +174,9 @@ scores:
 
 ## Extra compilation files
 
-### Opis reguły
+### Opis
 Dodatkowe pliki kompilacji są opisane kluczem **extra_compilation_files**.
-Szczegółowy opis zastosowania znajduje się tutaj: [Paczka z biblioteczką]([PL]%205.%20Paczka%20z%20biblioteczką.md).
+Szczegółowy opis zastosowania znajduje się tutaj: [Paczka z biblioteczką]([PL]%206.%20Paczka%20z%20biblioteczką.md).
 
 ### Jeśli niewpisana
 Nie zostaną dodane dodatkowe pliki.
@@ -184,5 +184,5 @@ Nie zostaną dodane dodatkowe pliki.
 ---
 
 ## Przykład pełnego pliku konfiguracyjnego
-Pełen plik konfiguracyjny znajduje się tutaj:
-[tre/config.yml](https://github.com/sio2project/task-package-Przykłads/blob/master/tutorial/tre/config.yml).
+Pełen plik konfiguracyjny znajduje się poniżej. Dostępna jest tylko wersja angielska.
+[tre/config.yml](https://github.com/sio2project/task-package-examples/blob/master/tutorial/tre/config.yml).
