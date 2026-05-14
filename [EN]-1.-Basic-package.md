@@ -82,9 +82,6 @@ overflow when squared:
 More advice on composing good tests (correct and complete) will be provided
 in a later part of this guidebook.
 
-### The easier way
-You can use our [package generator](https://paczkomat.dasie.mimuw.edu.pl/).
-
 ### Submitting a package to SIO2
 
 At this point our package is ready to be submitted to SIO2.
@@ -104,3 +101,6 @@ Choose the round and add the compressed file.
 Upon clicking **Send** you will be redirected to the **Problem packages** panel.
 In a short while our package's status should turn green and say "Uploaded"
 (you may need to reload the page to see it change).
+
+## The easier way
+You can use our [package generator](https://paczkomat.dasie.mimuw.edu.pl/) to generate .zip directory with all of the necessary files.
