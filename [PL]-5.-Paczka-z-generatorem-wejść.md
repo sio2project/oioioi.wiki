@@ -141,4 +141,4 @@ poziomu skomplikowania wejścia.
 
 ### Czyszczenie
 
-Aby wyczyścić wszystkie wygenerowane testy (prócz testów przykładowych), używamy `make clean-lea`.
+Aby wyczyścić wszystkie wygenerowane testy (prócz testów przykładowych), używamy `make clean-gen`.
