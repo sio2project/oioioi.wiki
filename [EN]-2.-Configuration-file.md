@@ -181,7 +181,7 @@ scores:
 ## Extra compilation files
 
 ### Description
-In order to link extra files (look at [Package with library tutorial]([EN]%206.%20Package%20with%20library.md)) use the key **extra_compilation_files**.
+In order to link extra files (look at [Package with library tutorial](https://github.com/sio2project/oioioi/wiki/%5BEN%5D-6.-Package-with-library)) use the key **extra_compilation_files**.
 
 ### If not specified
 No extra files will be linked.
