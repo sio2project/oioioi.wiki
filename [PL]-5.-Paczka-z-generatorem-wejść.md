@@ -1,21 +1,19 @@
 ## Problem
 
-We wszystkich poprzednich poradnikach, struktura wejścia była bardzo prosta.
-Przygotowanie plików wejściowych mogło nastąpić przez ręczne wpisanie wartości w edytorze,
-lub przez napisanie skrajnie prymitywnego skryptu w dowolnym języku.
+We wszystkich poprzednich poradnikach struktura wejścia była bardzo prosta.
+Przygotowanie plików wejściowych mogło nastąpić przez ręczne wpisanie wartości w edytorze lub przez napisanie prymitywnego skryptu w dowolnym języku.
 Niestety, nie zawsze jest to możliwe.
-W istotnej większości zadań, na wejściu chcemy umieszczać tablice, grafy, macierze i inne zaawansowane byty.
-System SIO2 umożliwia rozwiązanie tego problemu
-przez umieszczenie w paczce programu generującego potrzebne pliki wejściowe.
+W większości zadań na wejściu chcemy umieszczać tablice, grafy, macierze i inne zaawansowane byty.
+System SIO2 umożliwia rozwiązanie tego problemu przez umieszczenie w paczce programu generującego potrzebne pliki wejściowe.
 
 
 ## Zadanie
 
 Mamy dane drzewo, czyli spójny, nieskierowany i acykliczny graf.
 Składa się on z *n* wierzchołków i *n - 1* krawędzi.
-Zadaniem będzie wyznaczyć liczbę liści.
+Zadaniem będzie wyznaczenie liczby liści.
 Liściem nazywamy każdy wierzchołek (oprócz korzenia) o stopniu 1 (wychodzi z niego tylko jedna krawędź).
-Zadanie będzie mieć tytuł **Leaves** i skrót **lea**.
+Zadanie będzie miało tytuł **Leaves** i skrót **lea**.
 
 
 ### Testy
@@ -23,11 +21,10 @@ Zadanie będzie mieć tytuł **Leaves** i skrót **lea**.
 Przygotowanie testów jest bezapelacyjnie **najważniejszą** (i często najtrudniejszą) częścią opracowania.
 Testy powinny być tak dobrane, by różnicowały poszczególne klasy (poprawnych) rozwiązań.
 Dobierając testy, należy kierować się następującymi ogólnymi wytycznymi:
-* Przy każdym uruchomieniu generatorki, utworzone testy muszą być identyczne.
+* Przy każdym uruchomieniu generatorki utworzone testy muszą być identyczne.
 * To, ile punktów zdobywa dane rozwiązanie, powinno odzwierciedlać
 wysiłek (koncepcyjny i programistyczny) konieczny do jego opracowania.
-W przypadku wątpliwości należy równomiernie rozdzielić punkty
-między coraz efektywniejsze rozwiązania.
+W przypadku wątpliwości należy równomiernie rozdzielić punkty między coraz efektywniejsze rozwiązania.
 * To, ile testów przejdzie dane rozwiązanie, powinno
 zależeć jedynie od rodzaju rozwiązania, a nie od
 języka programowania, w którym jest zaimplementowane.
@@ -43,7 +40,7 @@ odpowiedź dla testu przykładowego), powinny otrzymywać 0 punktów
 nawet jeśli są trywialnie proste.
 * Program otrzymuje punkty za daną grupę testów, jeśli przejdzie
 wszystkie testy w zestawie.
-Należy starać się, w miarę rozsądku, minimalizować liczbę testów w grupie.
+* Należy starać się, w miarę rozsądku, minimalizować liczbę testów w grupie.
 
 
 ### Generator wejścia
@@ -64,14 +61,14 @@ unsigned randomUIntInRange(unsigned a, unsigned b) {
 ```
 Teraz zajmiemy się strukturą naszego testu.
 Warto zastanowić się, jakie dane musi posiadać test, aby jednoznacznie móc go wypisać.
-Można wtedy przydzielić temu jedną funkcję, a pozostałymi wypełniać strukturę testu.
+Można wtedy przydzielić temu jedną funkcję, a pozostałymi funkcjami wypełniać strukturę testu.
 W naszym przypadku będzie to:
 ```C++
 struct Test {
     int n;
     vector<pair<int, int>> edges;
 ```
-Rzeczywiście liczba wierzchołków i wektor krawędzi wystarczają do wypisania testu.
+Liczba wierzchołków i wektory krawędzi wystarczają do wypisania testu.
 Teraz przygotujmy funkcję, która posłuży do wypisywania danego testu.
 ```C++
 void print(int no, char *letter) {
@@ -89,16 +86,18 @@ void print(int no, char *letter) {
 ```
 Mamy funkcję, która przyjmuje numer grupy, oraz pierwszą literkę
 (często przydatne jeśli chcemy ileś pierwszych testów z grupy wygenerować ręcznie).
-Teraz jeśli stworzymy funkcję, która zwraca typ *Test*, możemy wywołać metodę print
+Teraz, jeśli stworzymy funkcję, która zwraca typ *Test*, możemy wywołać metodę print
 i automatycznie zostanie stworzony plik zawierający dany test.
 Stworzymy też funkcję *shuffle*, która pomiesza dane w wektorze
-(pamiętajmy, że nigdzie w zadaniu nie gwarantujemy konkretnej kolejności).
+(co możemy zrobić, bo w zadaniu nie gwarantujemy konkretnej kolejności).
 Warto zaznaczyć, że do losowania używamy funkcji dostarczonej przez bibliotekę *oi.h*.
 ```C++
 RG.randomShuffle(test->edges.begin(), test->edges.end());
 ```
 Teraz możemy stworzyć kilka różnych typów testów.
+
 Dokładniejszy ich opis można znaleźć w samym pliku generatorki.
+
 Kod jednej grupy w mainie wygląda następująco.
 ```C++
 { // Test group 1 - n <= 100
@@ -117,30 +116,29 @@ Warto zwrócić uwagę na poniższą linijkę.
 RG.setSeed(1);
 ```
 Ustawienie ziarna dla generatora gwarantuje, że testy będą deterministyczne.
-W tym zadaniu ziarno zmieniamy co każdą grupę,
-warto jednak zaznaczyć, że częstą praktyką jest ustalanie
+W tym zadaniu ziarno zmieniamy co każdą grupę, warto jednak zaznaczyć, że częstą praktyką jest ustalanie
 nowego ziarna dla każdego testu (wtedy zmiana konkretnego testu nie rzutuje na następne należące do tego samego ziarna).
 Więcej o ziarnie i pseudolosowości można przeczytać [tutaj](https://pl.wikipedia.org/wiki/Generator_liczb_pseudolosowych).
-Teraz po uruchomieniu `make ingen` w folderze **gue** powinny pojawić się wszystkie testy.
+Teraz po uruchomieniu `make ingen` w folderze **lea** powinny pojawić się wszystkie testy.
 
 
 ### Weryfikacja wejścia
 
 Podczas pracy nad testami bardzo często będziemy zmieniać generatorkę.
 Z reguły będziemy układać po jednej konkretnej funkcji, która ma sprawdzić pewną klasę rozwiązań.
-Możemy wtedy uruchomić testy i sprawdzić jakie wyniki otrzymują konkretne rozwiązania wzorcowe, błędne czy wolne.
+Możemy wtedy uruchomić testy i sprawdzić, jakie wyniki otrzymują konkretne rozwiązania wzorcowe, błędne czy wolne.
 Jak możemy jednak zadbać o poprawność tych testów?
 Z pomocą przychodzi program do weryfikacji wejścia.
 Będzie on działał na bardzo podobnej zasadzie co program do weryfikacji wyjścia, przedstawiony w poprzednim poradniku.
-Z pomocą biblioteki *oi.h* będziemy czytać plik wejściowy znak po znaku i sprawdzać czy spełnia on wymagania,
+Z pomocą biblioteki *oi.h* będziemy czytać plik wejściowy znak po znaku i sprawdzać, czy spełnia on wymagania,
 które gwarantujemy w zadaniu. Należy w szczególności pamiętać o informowaniu o spełnieniu konkretnych podzadań.
 Gotową weryfikatorkę możemy znaleźć w pliku
-[gueinwer.cpp](https://github.com/sio2project/task-package-examples/blob/master/tutorial/lea/prog/leainwer.cpp).
-Możemy uruchomić weryfikator wpisując w terminalu `make inwer`.
-Pisanie weryfikatora wejścia jest bardzo ważnym nawykiem i powinnien znajdować się on w każdej paczce niezależnie od
+[leainwer.cpp](https://github.com/sio2project/task-package-examples/blob/master/tutorial/lea/prog/leainwer.cpp).
+Możemy uruchomić weryfikator, wpisując w terminalu `make inwer`.
+Pisanie weryfikatora wejścia jest bardzo ważnym nawykiem i powinien znajdować się on w każdej paczce niezależnie od
 poziomu skomplikowania wejścia.
 
 
 ### Czyszczenie
 
-Aby wyczyścić wszystkie wygenerowane testy (prócz testów przykładowych) używamy `make clean-gen`.
+Aby wyczyścić wszystkie wygenerowane testy (prócz testów przykładowych), używamy `make clean-lea`.
