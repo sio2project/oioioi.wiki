@@ -7,7 +7,7 @@ Nie da się zweryfikować odpowiedzi przez porównanie z odpowiedzią wzorcową 
 podejść do podanego problemu.
 Można wypisywać po prostu liczbę *n*, można wypisać *n - 1* i *1* itd.
 Nawet narzucając dodatkowe ograniczenia takie jak posortowane liczby na wyjściu, trudno poradzić sobie z takimi zadaniami.
-Z pomocą przyjdzie nam program weryfikujący, który możemy napisać i dołączyć do paczki.
+Z pomocą przyjdzie nam program weryfikujący, który możemy napisać i dołączyć do paczki. Nazywamy go potocznie checkerką.
 
 
 ## Zadanie
@@ -16,7 +16,7 @@ Przygotujemy paczkę do zadania **Puzzle**, o skrócie **puz**.
 W zadaniu na wejściu podana będzie jedna liczba naturalna *n* oznaczająca długość boku prostokąta.
 Omawiany prostokąt będzie wymiarów *3 x n* i będziemy chcieli pokryć go w całości małymi prostokątami
 wielkości *1 x 2*, ustawiając je pionowo lub poziomo.
-Małe prostokąty nie mogą nachodzić na siebie, ani wychodzić poza duży prostokąt.
+Małe prostokąty nie mogą nachodzić na siebie ani wychodzić poza duży prostokąt.
 Jeśli pola nie da się pokryć, powinniśmy wypisać zdanie *Can't do that*.
 
 
@@ -26,16 +26,16 @@ Jeśli liczba *n* nie jest podzielna przez 2, to zadania nie da się rozwiązać
 Jest to spowodowane różną parzystością pola prostokąta i pojedynczej kostki (puzzla).
 W takim razie wypiszemy wtedy frazę *Can't do that*.
 Jeśli *n* jest liczbą parzystą, na pewno możemy pokryć pole, używając dokładnie *3n / 2* kostek.
-Jednym z najprostszych pokryć jest zakrycie całego prostokąta kładąc obok siebie poziomo kostki,
+Jednym z najprostszych pokryć jest zakrycie całego prostokąta, kładąc obok siebie poziomo kostki,
 idąc od lewej do prawej strony. Widać jednak, że nie jest to jedyne możliwe pokrycie.
 
 
 ### Weryfikator wyjścia
 
-Aby poradzić sobie z tym problemem napiszemy program
+Aby poradzić sobie z tym problemem, napiszemy program
 [puzchk.cpp](https://github.com/sio2project/task-package-examples/blob/master/tutorial/puz/prog/puzchk.cpp).
 Za jego pomocą powiemy systemowi, które odpowiedzi powinien traktować za poprawne, a które za błędne,
-oraz ile punktów przyznać.
+oraz ile punktów za nie przyznać.
 
 
 ### Biblioteka oi.h
@@ -63,8 +63,7 @@ W standardowej paczce istnieją trzy pliki Makefile.
 Pierwszy, ogólnego przeznaczenia
 [Makefile](https://github.com/sio2project/task-package-examples/blob/master/tutorial/puz/Makefile),
 drugi, znajdujący się w [doc/Makefile](https://github.com/sio2project/task-package-examples/blob/master/tutorial/puz/doc/Makefile),
-służący do kompilacji plików LaTeX-owych (o tym później),
-oraz trzeci, znajdujący się
+służący do kompilacji plików LaTeX-owych oraz trzeci, znajdujący się
 w [prog/Makefile](https://github.com/sio2project/task-package-examples/blob/master/tutorial/puz/prog/Makefile),
 który służy do kompilacji rozwiązań.
 Dokładna specyfikacja nie jest wymagana do korzystania z ułatwień dostarczonych przez program make,
@@ -98,7 +97,7 @@ Do przygotowania zadania będziemy używać szablonu
 [sinol.cls](https://github.com/sio2project/task-package-examples/blob/master/tutorial/puz/doc/spiral.cls).
 Nie będziemy wyjaśniać co się w nim dzieje, wyjaśnimy tylko sposób użytkowania.
 Najłatwiej wyjaśnić sposób działania, jak i przydatność tego sposobu, wstawiając przykład.
-Plikiem TeX, z którego wygenerowaliśmy plik z treści znajduje się
+Plikiem TeX, z którego wygenerowaliśmy plik z treścią znajduje się
 [tu](https://github.com/sio2project/task-package-examples/blob/master/tutorial/puz/doc/puzzad.tex).
 Możemy ustawić tam różne wartości na tytuł, id, datę, nazwę konkursu i wiele innych.
 Standardowo tworzy się główną sekcję, w której następuje opis problemu, potem następuje sekcja wejścia,
