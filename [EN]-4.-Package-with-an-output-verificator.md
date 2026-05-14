@@ -87,6 +87,8 @@ to estimate execution time
 * `make report > report.html` – generate an HTML report by running all solutions and save the result to the report.html file
 * `make oireport > oireport.html` – same as above, but sio2jail will be used to run
 
+You should run these commands in the main folder.
+The topic of the input generator and verifier will be covered in the next tutorial.
 
 ### LaTeX
 
