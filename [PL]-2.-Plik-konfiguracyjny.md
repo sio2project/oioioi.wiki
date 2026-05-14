@@ -174,7 +174,7 @@ scores:
 
 ### Opis
 Dodatkowe pliki kompilacji są opisane kluczem **extra_compilation_files**.
-Szczegółowy opis zastosowania znajduje się tutaj: [Paczka z biblioteczką]([PL]%206.%20Paczka%20z%20biblioteczką.md).
+Szczegółowy opis zastosowania znajduje się tutaj: [Paczka z biblioteczką](https://github.com/sio2project/oioioi/wiki/%5BPL%5D-6.-Paczka-z-biblioteczk%C4%85).
 
 ### W pzypadku nieustawienia
 Nie zostaną dodane dodatkowe pliki.
