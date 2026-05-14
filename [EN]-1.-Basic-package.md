@@ -82,6 +82,9 @@ overflow when squared:
 More advice on composing good tests (correct and complete) will be provided
 in a later part of this guidebook.
 
+### The easier way
+You can use our [package generator](https://paczkomat.dasie.mimuw.edu.pl/).
+
 ### Submitting a package to SIO2
 
 At this point our package is ready to be submitted to SIO2.
