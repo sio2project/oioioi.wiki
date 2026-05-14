@@ -97,3 +97,6 @@ Po kliknięciu na niego wyświetli się lista, z której wybieramy **Zadania**, 
 Wybieramy rundę i dodajemy skompresowany plik.
 Po kliknięciu **Wyślij** zostaniemy przeniesieni do strony **Paczki do zadań**,
 gdzie po chwili oczekiwania (i odświeżeniu strony) nasza paczka zaświeci się na zielono. Jej status zmieni się na "Uploded".
+
+## Łatwiejszy sposób
+Do wygenerowania katalogu .zip z wszystkimi niezbędnymi plikami możesz użyć naszego generatora: [package generator](https://paczkomat.dasie.mimuw.edu.pl/).
