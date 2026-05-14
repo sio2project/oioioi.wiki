@@ -120,7 +120,7 @@ In this task, we change the seed in every group,
 it is worth noting, however, that a common practice
 is to set new seed for each test (then the change of a particular test does not affect the next one belonging to the same group).
 You can read more about grain and pseudo-randomness [here](https://en.wikipedia.org/wiki/Pseudorandom_number_generator).
-Now after running `make ingen` all tests should appear in the **gue** folder.
+Now after running `make ingen` all tests should appear in the **lea** folder.
 
 
 ### Input verification
@@ -134,7 +134,7 @@ It will work on a very similar principle as the output verification program pres
 With the help of the *oi.h* library we will read the input file character by character
 and check if it meets the requirements, which we guarantee in the task.
 In particular, remember to inform about the fulfilment of specific subtasks.
-Finished input verificator can be found in [gueinwer.cpp](https://github.com/sio2project/task-package-examples/blob/master/tutorial/lea/prog/leainwer.cpp).
+Finished input verificator can be found in [leainwer.cpp](https://github.com/sio2project/task-package-examples/blob/master/tutorial/lea/prog/leainwer.cpp).
 We can start the verifier by entering `make inwer` in the terminal.
 Writing an input verifier is a very important habit and it should be found in every package regardless of
 level of input complexity.
